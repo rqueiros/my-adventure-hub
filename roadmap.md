@@ -1,4 +1,7 @@
 # Formações
+- [ ] Criar /admin estático com formulários para as facetas e geração de Markdown para FTP.
+- [ ] Verificar geração, cópia e descarga sem alterar conteúdo publicado.
+- [ ] Decidir proteção de acesso — aguarda escolha do utilizador; autenticação não será simulada no cliente.
 - [x] Associar uma imagem a cada formação.
 - [x] Substituir imagens geradas por imagens oficiais das plataformas e verificar carregamento em computador e telemóvel.
 - [x] Acrescentar janela de pedido com nome, email e mensagem.

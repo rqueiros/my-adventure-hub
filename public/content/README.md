@@ -110,6 +110,18 @@ O bloco `inquiry` em `formacoes.md` contém os textos da janela de pedido. Os pe
 
 ## Notas
 
+### Editor `/admin`
+
+O editor estático gera um bloco YAML para acrescentar a `items:` ou uma cópia completa do ficheiro da faceta, com o novo registo incluído. Não publica alterações nem escreve no servidor. Não tem proteção privada por password; não contém dados privados ou operações de administração remota.
+
+1. Abra `/admin`, escolha a faceta e preencha os campos.
+2. Clique em **Gerar Markdown**.
+3. **Copiar bloco**: cole dentro de `items:`, antes do último `---`, mantendo a indentação. **Descarregar ficheiro completo**: inclui os registos atuais mais o novo, preservando os restantes campos (como `inquiry`). Os comentários YAML podem ser reformatados.
+4. Reveja o resultado, faça backup e envie o ficheiro por FTP para `content/`. Cada descarga inclui apenas o novo registo gerado e os registos já disponíveis no site: envie o ficheiro atualizado antes de gerar outra descarga da mesma faceta para não perder adições anteriores.
+5. Envie as imagens separadamente para o caminho indicado no formulário. Recarregue o site após o envio por FTP.
+
+Os campos, categorias e textos do editor estão em `admin.md`. Os artigos científicos continuam a vir do ORCID, não deste editor.
+
 - O `date` é sempre ISO `YYYY-MM-DD`.
 - O `id` tem de ser único dentro da faceta (é usado nos links das opiniões).
 - A contagem de artigos vem em tempo real do ORCID; não há ficheiro markdown para artigos.
