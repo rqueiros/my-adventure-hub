@@ -8,6 +8,11 @@ bio: >-
 orcid: 0000-0002-1985-6285
 website: https://www.ricardoqueiros.com
 avatar: /images/ricardo-queiros-avatar.jpg
+featured:
+  title: Vibeteaching
+  description: Ensinar com IA
+  linkLabel: Explorar Vibeteaching
+  url: https://www.ricardoqueiros.com/vibeteaching
 academicLinks:
   - label: ORCID
     url: https://orcid.org/0000-0002-1985-6285

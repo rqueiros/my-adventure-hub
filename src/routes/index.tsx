@@ -171,6 +171,17 @@ function Dashboard() {
       </header>
 
       <main className="max-w-7xl mx-auto space-y-16">
+        {profile.featured && (
+          <section className="animate-fade-up rounded-2xl border border-primary/40 bg-primary/10 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-primary">{profile.featured.title}</h2>
+              <p className="mt-2 text-lg text-foreground">{profile.featured.description}</p>
+            </div>
+            <a href={profile.featured.url} className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3 font-mono text-xs font-bold text-primary-foreground transition-opacity hover:opacity-90 shrink-0">
+              {profile.featured.linkLabel} <ExternalLink className="size-4" />
+            </a>
+          </section>
+        )}
         {/* Overview (moved up) */}
         <section className="animate-fade-up">
           <div className="flex items-center gap-4 border-l-2 border-primary pl-4 mb-6">

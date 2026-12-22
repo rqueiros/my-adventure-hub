@@ -12,5 +12,5 @@
 - [ ] Definir a capa da formação "Criação de MCPs Educacionais" — das imagens enviadas, a que falta é uma grelha com as 7 formações.
 - [x] Todas as capas das formações com a mesma altura na página.
 # Analytics e Vibeteaching
-- [ ] Ligar Google Analytics ao site (aguarda o ID de medição do utilizador).
-- [ ] Destaque do Vibeteaching na página principal (texto aguarda resposta do utilizador).
+- [ ] Ligar Google Analytics ao site — ligação recusada; aguarda autorização e ID de medição.
+- [x] Destaque do Vibeteaching na página principal com «Ensinar com IA» e ligação ao site.
