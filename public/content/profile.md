@@ -13,6 +13,8 @@ featured:
   description: Ensinar com IA
   linkLabel: Explorar Vibeteaching
   url: https://www.ricardoqueiros.com/vibeteaching
+gamibot:
+  title: Gamibot
 academicLinks:
   - label: ORCID
     url: https://orcid.org/0000-0002-1985-6285

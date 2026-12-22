@@ -14,3 +14,5 @@
 # Analytics e Vibeteaching
 - [ ] Ligar Google Analytics ao site — ligação recusada; aguarda autorização e ID de medição.
 - [x] Destaque do Vibeteaching na página principal com «Ensinar com IA» e ligação ao site.
+- [x] Reduzir o destaque do Vibeteaching e apresentar o Gamibot ao lado.
+- [ ] Ligar o Gamibot ao endereço correto — aguarda resposta do utilizador.

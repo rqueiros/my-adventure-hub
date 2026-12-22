@@ -85,6 +85,7 @@ export type Profile = {
   website: string;
   avatar: string;
   featured?: { title: string; description: string; linkLabel: string; url: string };
+  gamibot?: { title: string; url?: string };
   academicLinks?: { label: string; url: string }[];
   socials: { twitter: string; linkedin: string; github: string; youtube: string; email: string };
 };
